@@ -1404,10 +1404,9 @@ p {
   min-height: 70px;
 }
 
-/* Logo styling (desktop) — mobile logo stays at 110px/35px, do not adjust */
 .logo {
   max-height: 40px;
-  max-width: 160px !important;
+  max-width: 100% !important;
   height: auto;
   width: auto;
   display: block;
@@ -11566,15 +11565,15 @@ nav.navbar .sub-menu li a {
 }
 
 .navbar .pd-topbar .pd-topbar-logo img.logo {
-  width: 66px !important;
+  width: 90px !important;
   height: auto !important;
-  max-width: none !important;
+  max-width: 100% !important;
 }
 
 .navbar .pd-topbar .pd-topbar-logo img.logo {
-  width: 180px !important;
+  width: 90px !important;
   height: auto !important;
-  max-width: none !important;
+  max-width: 100% !important;
   max-height: none !important;
 }
 
@@ -11592,7 +11591,7 @@ nav.navbar .sub-menu li a {
 
 @media (max-width: 768px) {
 .navbar .pd-topbar .pd-topbar-logo img.logo {
-  width: 150px !important;
+  width: 90px !important;
   height: auto !important;
 }
 
@@ -11604,9 +11603,9 @@ nav.navbar .sub-menu li a {
 }
 
 .navbar .pd-topbar .pd-topbar-logo img.logo {
-  width: 96px !important;
-  height: 96px !important;
-  max-width: 96px !important;
+  width: 90px !important;
+  height: auto !important;
+  max-width: 100% !important;
   max-height: 96px !important;
 }
 
@@ -11624,9 +11623,9 @@ nav.navbar .sub-menu li a {
 
 @media (max-width: 768px) {
 .navbar .pd-topbar .pd-topbar-logo img.logo {
-  width: 84px !important;
-  height: 84px !important;
-  max-width: 84px !important;
+  width: 90px !important;
+  height: auto !important;
+  max-width: 100% !important;
   max-height: 84px !important;
 }
 
@@ -11715,31 +11714,31 @@ nav.navbar .sub-menu li a {
 }
 
 @media (max-width: 600px) {
-  .accessibility-statement {
+.accessibility-statement {
     padding: 45px 16px;
   }
 
-  .accessibility-title {
+.accessibility-title {
     font-size: 1.5rem;
     margin-bottom: 1rem;
   }
 
-  .accessibility-text {
+.accessibility-text {
     font-size: 0.95rem;
     line-height: 1.7;
     margin-bottom: 1.4rem;
   }
 
-  .accessibility-contacts {
+.accessibility-contacts {
     flex-direction: column;
     gap: 0.5rem;
   }
 
-  .contact-divider {
+.contact-divider {
     display: none;
   }
 
-  .accessibility-link {
+.accessibility-link {
     font-size: 0.95rem;
   }
 }
