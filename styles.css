@@ -11849,6 +11849,27 @@ body.acc-highlight-links a {
   text-decoration: underline !important;
   background: #fff3bf !important;
 }
+
+.dani-faq-section .dani-faq-answer {
+  max-height: none !important;
+  overflow: visible !important;
+  opacity: 1 !important;
+  padding: 0 24px 22px 24px !important;
+}
+
+.dani-faq-section .dani-faq-question {
+  cursor: default !important;
+  font-weight: 700 !important;
+  font-size: 1.05rem !important;
+  color: var(--primary, var(--background-color, var(--background, var(--bg-light, #1E3A5F)))) !important;
+  padding: 20px 24px 4px 24px !important;
+  background: transparent !important;
+  border: none !important;
+}
+
+.dani-faq-section .dani-faq-icon {
+  color: var(--primary, var(--background-color, var(--background, var(--bg-light, #1E3A5F)))) !important;
+}
 /* mobile-submenu-overflow-fix */
 @media (max-width: 768px) {
   .navbar .sub-menu.mobile-expanded,
