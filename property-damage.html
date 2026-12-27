@@ -2463,49 +2463,7 @@ body:has(.zappy-announcement-bar) .navbar:not(.zappy-catalog-menu):not(.mobile-s
     </div>
 
     <div class="lead-form-card">
-      <form class="lead-form" id="leadForm" novalidate="">
-        <div class="lead-form-field">
-          <label for="fullName">שם מלא *</label>
-          <input type="text" id="fullName" name="fullName" placeholder="ישראל ישראלי" required="" autocomplete="name" aria-required="true">
-        </div>
-
-        <div class="lead-form-field">
-          <label for="phone">טלפון נייד *</label>
-          <input type="tel" id="phone" name="phone" placeholder="050-000-0000" required="" autocomplete="tel" pattern="[0-9\- ]{9,15}" aria-required="true">
-        </div>
-
-        <div class="lead-form-field">
-          <label for="damageType">סוג הנזק *</label>
-          <select id="damageType" name="damageType" required="" aria-required="true">
-            <option value="" disabled="" selected="">בחרו סוג נזק</option>
-            <option value="flood">נזקי מים / הצפה</option>
-            <option value="fire">נזקי שריפה</option>
-            <option value="structure">נזקי מבנה / סדקים</option>
-            <option value="theft">פריצה / גניבה</option>
-            <option value="third-party">נזקי צד ג'</option>
-            <option value="other">אחר</option>
-          </select>
-        </div>
-
-        <div class="lead-form-field">
-          <label for="city">עיר</label>
-          <input type="text" id="city" name="city" placeholder="תל אביב" autocomplete="address-level2">
-        </div>
-
-        <div class="lead-form-field">
-          <label for="eventDate">מתי קרה האירוע?</label>
-          <input type="date" id="eventDate" name="eventDate">
-        </div>
-
-        <button type="submit" class="lead-form-submit">
-          <span>שליחת פרטים</span>
-          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false">
-            <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M12 5l7 7-7 7"></path>
-          </svg>
-        </button>
-
-        <p class="lead-form-privacy">הפרטים מוגנים ולא יועברו לצד שלישי. שליחת הטופס מהווה הסכמה ליצירת קשר.</p>
-      </form>
+      <form dir="rtl" style="font-family:Arial,sans-serif;background:#fff;padding:24px;border-radius:16px;display:grid;gap:12px" onsubmit="event.preventDefault();var f=this;var t='שלום דני, אשמח לייעוץ ראשוני חינם בנושא נזק לרכוש.%0Aשם מלא: '+encodeURIComponent(f.name.value)+'%0Aטלפון: '+encodeURIComponent(f.phone.value)+'%0Aסוג הנזק: '+encodeURIComponent(f.damage.value)+'%0Aעיר: '+encodeURIComponent(f.city.value)+'%0Aמתי קרה האירוע: '+encodeURIComponent(f.when.value);window.open('https://wa.me/972507591162?text='+t,'_blank');"><label>שם מלא *<input name="name" required="" style="width:100%;padding:12px;border:1px solid #ccc;border-radius:8px"></label><label>טלפון נייד *<input name="phone" required="" style="width:100%;padding:12px;border:1px solid #ccc;border-radius:8px"></label><label>סוג הנזק *<select name="damage" required="" style="width:100%;padding:12px;border:1px solid #ccc;border-radius:8px"><option value="">בחרו סוג נזק</option><option>נזקי מים / הצפה</option><option>נזקי שריפה</option><option>נזקי מבנה / סדקים</option><option>פריצה / גניבה</option><option>נזקי צד ג'</option><option>אחר</option></select></label><label>עיר<input name="city" style="width:100%;padding:12px;border:1px solid #ccc;border-radius:8px"></label><label>מתי קרה האירוע?<input name="when" type="date" style="width:100%;padding:12px;border:1px solid #ccc;border-radius:8px"></label><button style="background:#25D366;color:#fff;border:0;padding:14px;border-radius:8px;font-size:18px;cursor:pointer">שליחה בוואטסאפ</button></form>
       <div class="lead-form-success" id="leadFormSuccess" role="status" aria-live="polite" hidden="">
         <svg viewBox="0 0 24 24" width="48" height="48" aria-hidden="true" focusable="false">
           <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"></circle>

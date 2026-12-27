@@ -637,6 +637,55 @@ window.onload = function() {
 })();
 /* ZAPPY_CUSTOM_JS_END:a2f854527884 */
 
+/* ZAPPY_CUSTOM_JS_START:2dcfacad52ef */
+(function () {
+  function __zappyCustomInit() {
+    try {
+(function () {
+  function hookLeadForm() {
+    var form = document.querySelector('.lead-form-card form');
+    if (!form) return;
+    if (form.getAttribute('data-zappy-wa-hooked')) return;
+    form.setAttribute('data-zappy-wa-hooked', '1');
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var g = function (n) {
+        var el = form.querySelector('[name="' + n + '"]');
+        return el ? el.value : '';
+      };
+      var name = (g('name') || '').trim();
+      var phone = (g('phone') || '').trim();
+      var damage = (g('damage') || '').trim();
+      var city = (g('city') || '').trim();
+      var when = (g('when') || '').trim();
+      var t = 'שלום דני, אשמח לייעוץ ראשוני חינם בנושא נזק לרכוש.\n'
+        + 'שם מלא: ' + name + '\n'
+        + 'טלפון: ' + phone + '\n'
+        + 'סוג הנזק: ' + damage + '\n'
+        + 'עיר: ' + city + '\n'
+        + 'מתי קרה האירוע: ' + when;
+      var url = 'https://wa.me/972507591162?text=' + encodeURIComponent(t);
+      location.href = url;
+    });
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', hookLeadForm);
+  } else {
+    hookLeadForm();
+  }
+})();
+    } catch (e) {
+      if (typeof console !== 'undefined' && console.warn) { console.warn('[zappy-custom-js]', e); }
+    }
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', __zappyCustomInit);
+  } else {
+    __zappyCustomInit();
+  }
+})();
+/* ZAPPY_CUSTOM_JS_END:2dcfacad52ef */
+
 
 /* ZAPPY_PUBLISHED_LIGHTBOX_RUNTIME */
 (function(){
