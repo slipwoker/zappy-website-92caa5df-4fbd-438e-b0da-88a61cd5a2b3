@@ -11560,6 +11560,16 @@ nav.navbar .sub-menu li a {
 .navbar.scrolled .search-toggle {
   color: #FFFFFF !important;
 }
+
+#layout-1798390409118 .pd-rating-pill .pd-rating-stars {
+  color: #F5B301 !important;
+}
+
+.navbar .pd-topbar .pd-topbar-logo img.logo {
+  width: 66px !important;
+  height: auto !important;
+  max-width: none !important;
+}
 /* mobile-submenu-overflow-fix */
 @media (max-width: 768px) {
   .navbar .sub-menu.mobile-expanded,
