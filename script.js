@@ -596,6 +596,47 @@ window.onload = function() {
   } catch (e) {}
 })();
 
+/* ZAPPY_CUSTOM_JS_START:a2f854527884 */
+(function () {
+  function __zappyCustomInit() {
+    try {
+(function () {
+  var form = document.getElementById('leadForm');
+  if (!form) return;
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var fullName = (document.getElementById('fullName') && document.getElementById('fullName').value || '').trim();
+    var phone = (document.getElementById('phone') && document.getElementById('phone').value || '').trim();
+    var damageTypeEl = document.getElementById('damageType');
+    var damageType = damageTypeEl ? (damageTypeEl.options[damageTypeEl.selectedIndex] ? damageTypeEl.options[damageTypeEl.selectedIndex].text : '').trim() : '';
+    var city = (document.getElementById('city') && document.getElementById('city').value || '').trim();
+    var eventDate = (document.getElementById('eventDate') && document.getElementById('eventDate').value || '').trim();
+
+    var lines = [];
+    lines.push('שלום דני, אני מעוניין בייעוץ ראשוני.');
+    lines.push('שם מלא: ' + fullName);
+    lines.push('טלפון: ' + phone);
+    lines.push('סוג הנזק: ' + damageType);
+    lines.push('עיר: ' + city);
+    lines.push('מתי קרה האירוע: ' + eventDate);
+
+    var message = lines.join('\n');
+    var url = 'https://wa.me/972507591162?text=' + encodeURIComponent(message);
+    location.href = url;
+  });
+})();
+    } catch (e) {
+      if (typeof console !== 'undefined' && console.warn) { console.warn('[zappy-custom-js]', e); }
+    }
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', __zappyCustomInit);
+  } else {
+    __zappyCustomInit();
+  }
+})();
+/* ZAPPY_CUSTOM_JS_END:a2f854527884 */
+
 
 /* ZAPPY_PUBLISHED_LIGHTBOX_RUNTIME */
 (function(){
