@@ -10655,8 +10655,8 @@ html body .svc-clients-section .svc-clients-grid { display: grid !important; }
   display: flex !important;
   flex-direction: column !important;
   gap: 8px !important;
-  font-weight: 600 !important;
-  color: var(--background-color, var(--background, var(--bg-light, #1E3A5F))) !important;
+  font-weight: 700 !important;
+  color: #0A2342 !important;
   font-size: 14px !important;
 }
 
@@ -10930,7 +10930,7 @@ html body .svc-clients-section .svc-clients-grid { display: grid !important; }
 }
 
 #zappy-section-3 .lead-form-card label {
-  color: var(--background-color, var(--background, var(--bg-light, #1E3A5F))) !important;
+  color: #0A2342 !important;
   font-weight: 700 !important;
 }
 

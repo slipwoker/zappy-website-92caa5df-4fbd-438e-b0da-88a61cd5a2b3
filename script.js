@@ -686,6 +686,141 @@ window.onload = function() {
 })();
 /* ZAPPY_CUSTOM_JS_END:2dcfacad52ef */
 
+/* ZAPPY_CUSTOM_JS_START:6893950415d6 */
+(function () {
+  function __zappyCustomInit() {
+    try {
+if (window.location.pathname === '/property-damage') {
+  (function() {
+    function applyOnlyLogoNav() {
+      var navbar = document.querySelector('.navbar');
+      if (!navbar) return;
+      var hide = function(sel) {
+        var els = navbar.querySelectorAll(sel);
+        els.forEach(function(el) { el.style.setProperty('display', 'none', 'important'); });
+      };
+      hide('.nav-menu');
+      hide('.nav-cta-container');
+      hide('.mobile-toggle');
+      hide('.phone-header-btn');
+      var group = navbar.querySelector('.nav-right-group');
+      if (group) {
+        group.style.setProperty('width', '100%', 'important');
+        group.style.setProperty('justify-content', 'center', 'important');
+        group.style.setProperty('display', 'flex', 'important');
+      }
+      var brand = navbar.querySelector('.nav-brand');
+      if (brand) { brand.style.setProperty('margin', '0 auto', 'important'); }
+      var container = navbar.querySelector('.nav-container');
+      if (container) {
+        container.style.setProperty('display', 'flex', 'important');
+        container.style.setProperty('justify-content', 'center', 'important');
+      }
+    }
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', applyOnlyLogoNav);
+    } else {
+      applyOnlyLogoNav();
+    }
+  })();
+}
+    } catch (e) {
+      if (typeof console !== 'undefined' && console.warn) { console.warn('[zappy-custom-js]', e); }
+    }
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', __zappyCustomInit);
+  } else {
+    __zappyCustomInit();
+  }
+})();
+/* ZAPPY_CUSTOM_JS_END:6893950415d6 */
+
+/* ZAPPY_CUSTOM_JS_START:699c46c23424 */
+(function () {
+  function __zappyCustomInit() {
+    try {
+if (window.location.pathname === '/property-damage') {
+  (function() {
+    document.querySelectorAll('#pd-navbar-logo-only').forEach(function(el) {
+      if (el.parentNode) el.parentNode.removeChild(el);
+    });
+  })();
+}
+    } catch (e) {
+      if (typeof console !== 'undefined' && console.warn) { console.warn('[zappy-custom-js]', e); }
+    }
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', __zappyCustomInit);
+  } else {
+    __zappyCustomInit();
+  }
+})();
+/* ZAPPY_CUSTOM_JS_END:699c46c23424 */
+
+/* ZAPPY_CUSTOM_JS_START:0d640c0ac110 */
+(function () {
+  function __zappyCustomInit() {
+    try {
+(function() {
+  var onPropertyDamage =
+    window.location.pathname === '/property-damage' ||
+    (window.location.search || '').indexOf('property-damage') !== -1 ||
+    (window.location.href || '').indexOf('property-damage') !== -1;
+  if (!onPropertyDamage) return;
+
+  function apply() {
+    var navbar = document.querySelector('.navbar');
+    if (!navbar) return;
+    var hide = function(sel) {
+      var els = navbar.querySelectorAll(sel);
+      els.forEach(function(el) {
+        el.style.setProperty('display', 'none', 'important');
+        el.style.setProperty('visibility', 'hidden', 'important');
+      });
+    };
+    hide('.nav-menu');
+    hide('.nav-cta-container');
+    hide('.mobile-toggle');
+    hide('.phone-header-btn');
+
+    var group = navbar.querySelector('.nav-right-group');
+    if (group) {
+      group.style.setProperty('width', '100%', 'important');
+      group.style.setProperty('justify-content', 'center', 'important');
+      group.style.setProperty('display', 'flex', 'important');
+    }
+    var brand = navbar.querySelector('.nav-brand');
+    if (brand) brand.style.setProperty('margin', '0 auto', 'important');
+    var container = navbar.querySelector('.nav-container');
+    if (container) {
+      container.style.setProperty('display', 'flex', 'important');
+      container.style.setProperty('justify-content', 'center', 'important');
+    }
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', apply);
+    window.addEventListener('load', apply);
+  } else {
+    apply();
+  }
+  window.addEventListener('load', apply);
+  setTimeout(apply, 800);
+})();
+    } catch (e) {
+      if (typeof console !== 'undefined' && console.warn) { console.warn('[zappy-custom-js]', e); }
+    }
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', __zappyCustomInit);
+  } else {
+    __zappyCustomInit();
+  }
+})();
+/* ZAPPY_CUSTOM_JS_END:0d640c0ac110 */
+
 
 /* ZAPPY_PUBLISHED_LIGHTBOX_RUNTIME */
 (function(){
