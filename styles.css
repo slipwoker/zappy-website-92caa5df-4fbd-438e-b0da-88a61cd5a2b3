@@ -11636,6 +11636,113 @@ nav.navbar .sub-menu li a {
   padding-bottom: 8px !important;
 }
 }
+
+/* AI-generated section */
+.accessibility-statement {
+  background: var(--gradient-primary, linear-gradient(180deg, #24476F 0%, #1D3657 100%));
+  padding: 60px 20px;
+  text-align: center;
+  direction: rtl;
+  font-family: system-ui, sans-serif;
+}
+
+.accessibility-container {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.accessibility-title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 1.25rem;
+  letter-spacing: 0.02em;
+}
+
+.accessibility-text {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: rgba(255, 255, 255, 0.92);
+  margin-bottom: 1.75rem;
+  max-width: 620px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.accessibility-contacts {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.75rem 1.5rem;
+}
+
+.accessibility-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #F5D57A;
+  font-weight: 600;
+  font-size: 1.05rem;
+  text-decoration: none;
+  padding: 0.5rem 0.75rem;
+  border-radius: 8px;
+  transition: background-color 0.25s ease, color 0.25s ease, transform 0.2s ease;
+}
+
+.accessibility-link:hover,
+.accessibility-link:focus-visible {
+  background-color: rgba(255, 255, 255, 0.12);
+  color: #FFE9A8;
+  transform: translateY(-1px);
+  outline: none;
+}
+
+.accessibility-link:focus-visible {
+  box-shadow: 0 0 0 3px rgba(245, 213, 122, 0.6);
+}
+
+.contact-icon {
+  font-size: 1.15rem;
+  line-height: 1;
+}
+
+.contact-divider {
+  width: 1px;
+  height: 24px;
+  background-color: rgba(255, 255, 255, 0.3);
+  display: inline-block;
+}
+
+@media (max-width: 600px) {
+  .accessibility-statement {
+    padding: 45px 16px;
+  }
+
+  .accessibility-title {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .accessibility-text {
+    font-size: 0.95rem;
+    line-height: 1.7;
+    margin-bottom: 1.4rem;
+  }
+
+  .accessibility-contacts {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .contact-divider {
+    display: none;
+  }
+
+  .accessibility-link {
+    font-size: 0.95rem;
+  }
+}
 /* mobile-submenu-overflow-fix */
 @media (max-width: 768px) {
   .navbar .sub-menu.mobile-expanded,
