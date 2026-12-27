@@ -883,6 +883,72 @@ if (window.location.pathname === '/property-damage') {
 })();
 /* ZAPPY_BLOCK_RUNTIME_END */
 
+/* ZAPPY_CUSTOM_JS_START:1aecd328dcdc */
+(function () {
+  function __zappyCustomInit() {
+    try {
+(function () {
+  var widget = document.getElementById('acc-widget');
+  if (!widget) return;
+  var toggle = widget.querySelector('.acc-toggle');
+  var menu = widget.querySelector('.acc-menu');
+  var scale = 1;
+  var steps = 0;
+
+  toggle.addEventListener('click', function (e) {
+    e.stopPropagation();
+    var open = menu.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  document.addEventListener('click', function (e) {
+    if (!widget.contains(e.target)) {
+      menu.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  function applyFontScale() {
+    document.documentElement.style.fontSize = scale * 100 + '%';
+  }
+
+  widget.addEventListener('click', function (e) {
+    var btn = e.target.closest('.acc-item');
+    if (!btn) return;
+    var action = btn.getAttribute('data-action');
+    if (action === 'increase') {
+      steps = Math.min(steps + 1, 5);
+      scale = 1 + steps * 0.1;
+      applyFontScale();
+    } else if (action === 'decrease') {
+      steps = Math.max(steps - 1, -3);
+      scale = Math.max(1 + steps * 0.1, 0.7);
+      applyFontScale();
+    } else if (action === 'contrast') {
+      document.body.classList.toggle('acc-high-contrast');
+    } else if (action === 'links') {
+      document.body.classList.toggle('acc-highlight-links');
+    } else if (action === 'reset') {
+      steps = 0;
+      scale = 1;
+      applyFontScale();
+      document.body.classList.remove('acc-high-contrast');
+      document.body.classList.remove('acc-highlight-links');
+    }
+  });
+})();
+    } catch (e) {
+      if (typeof console !== 'undefined' && console.warn) { console.warn('[zappy-custom-js]', e); }
+    }
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', __zappyCustomInit);
+  } else {
+    __zappyCustomInit();
+  }
+})();
+/* ZAPPY_CUSTOM_JS_END:1aecd328dcdc */
+
 
 /* ZAPPY_PUBLISHED_LIGHTBOX_RUNTIME */
 (function(){
