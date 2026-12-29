@@ -1120,6 +1120,109 @@ if (window.location.pathname === '/property-damage') {
 })();
 /* ZAPPY_CUSTOM_JS_END:2e574387366b */
 
+/* ZAPPY_CUSTOM_JS_START:cc92f5d88110 */
+(function () {
+  function __zappyCustomInit() {
+    try {
+(function () {
+  // Only run on the property-damage page
+  var path = window.location.pathname;
+  var isTargetPage = path === '/property-damage' || path === '/property-damage/';
+  if (!isTargetPage) return;
+
+  // Only add the custom scrollbar on touch/mobile-like narrow viewports
+  function isMobile() {
+    return window.innerWidth <= 768 || 'ontouchstart' in window || navigator.maxTouchPoints > 0;
+  }
+  if (!isMobile()) return;
+
+  if (document.getElementById('pd-custom-scrollbar')) return;
+
+  var scrollEl = document.scrollingElement || document.documentElement;
+
+  // Build the track + thumb
+  var track = document.createElement('div');
+  track.id = 'pd-custom-scrollbar';
+  track.setAttribute('aria-hidden', 'true');
+  track.innerHTML = '<div id="pd-custom-scrollbar-thumb"></div>';
+  document.body.appendChild(track);
+
+  var thumb = document.getElementById('pd-custom-scrollbar-thumb');
+
+  var style = document.createElement('style');
+  style.id = 'pd-custom-scrollbar-style';
+  style.textContent =
+    '#pd-custom-scrollbar{position:fixed;top:0;right:0;width:12px;height:100%;z-index:2147483646;background:#e5e7eb;pointer-events:auto;}' +
+    '#pd-custom-scrollbar-thumb{position:absolute;top:0;right:0;left:0;min-height:40px;background:#b8860b;border-radius:8px;border:2px solid #e5e7eb;box-sizing:border-box;}';
+  document.head.appendChild(style);
+
+  function update() {
+    var total = scrollEl.scrollHeight - scrollEl.clientHeight;
+    if (total <= 0) { track.style.display = 'none'; return; }
+    track.style.display = 'block';
+    var trackH = track.clientHeight;
+    var thumbH = Math.max(40, (scrollEl.clientHeight / scrollEl.scrollHeight) * trackH);
+    thumb.style.height = thumbH + 'px';
+    var maxTop = trackH - thumbH;
+    var top = (scrollEl.scrollTop / total) * maxTop;
+    thumb.style.top = top + 'px';
+  }
+
+  // Let the thumb be draggable
+  var dragging = false;
+  thumb.addEventListener('touchstart', function (e) { dragging = true; e.preventDefault(); }, { passive: false });
+  thumb.addEventListener('mousedown', function (e) { dragging = true; e.preventDefault(); });
+  document.addEventListener('touchmove', function (e) {
+    if (!dragging) return;
+    var trackRect = track.getBoundingClientRect();
+    var y = e.touches[0].clientY - trackRect.top;
+    var total = scrollEl.scrollHeight - scrollEl.clientHeight;
+    var thumbH = thumb.offsetHeight;
+    var maxTop = track.clientHeight - thumbH;
+    var ratio = Math.max(0, Math.min(1, y / maxTop));
+    scrollEl.scrollTop = ratio * total;
+  }, { passive: true });
+  document.addEventListener('mousemove', function (e) {
+    if (!dragging) return;
+    var trackRect = track.getBoundingClientRect();
+    var y = e.clientY - trackRect.top;
+    var total = scrollEl.scrollHeight - scrollEl.clientHeight;
+    var thumbH = thumb.offsetHeight;
+    var maxTop = track.clientHeight - thumbH;
+    var ratio = Math.max(0, Math.min(1, y / maxTop));
+    scrollEl.scrollTop = ratio * total;
+  });
+  document.addEventListener('touchend', function () { dragging = false; });
+  document.addEventListener('mouseup', function () { dragging = false; });
+
+  // Tap on track jumps
+  track.addEventListener('click', function (e) {
+    if (e.target === thumb) return;
+    var trackRect = track.getBoundingClientRect();
+    var y = e.clientY - trackRect.top;
+    var total = scrollEl.scrollHeight - scrollEl.clientHeight;
+    var thumbH = thumb.offsetHeight;
+    var maxTop = track.clientHeight - thumbH;
+    var ratio = Math.max(0, Math.min(1, y / maxTop));
+    scrollEl.scrollTop = ratio * total;
+  });
+
+  window.addEventListener('scroll', update, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+})();
+    } catch (e) {
+      if (typeof console !== 'undefined' && console.warn) { console.warn('[zappy-custom-js]', e); }
+    }
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', __zappyCustomInit);
+  } else {
+    __zappyCustomInit();
+  }
+})();
+/* ZAPPY_CUSTOM_JS_END:cc92f5d88110 */
+
 
 /* ZAPPY_PUBLISHED_LIGHTBOX_RUNTIME */
 (function(){

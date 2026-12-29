@@ -11986,6 +11986,69 @@ nav.navbar .pd-topbar .pd-topbar-logo .logo-link .logo-text-wrap .logo-text-main
 }
 
 
+
+html {
+  overflow-y: scroll !important;
+  scrollbar-width: auto !important;
+  scrollbar-color: #b8860b #e5e7eb !important;
+  -ms-overflow-style: auto !important;
+}
+
+html,body {
+  overflow-x: clip !important;
+}
+
+body {
+  overflow-y: visible !important;
+}
+
+html::-webkit-scrollbar,body::-webkit-scrollbar {
+  width: 12px !important;
+  display: block !important;
+}
+
+html::-webkit-scrollbar-track,body::-webkit-scrollbar-track {
+  background: #e5e7eb !important;
+}
+
+html::-webkit-scrollbar-thumb,body::-webkit-scrollbar-thumb {
+  background: #b8860b !important;
+  border-radius: 8px !important;
+  border: 2px solid #e5e7eb !important;
+}
+/* zappy-self-heal */
+html { -ms-overflow-style: auto !important; }
+
+/* zappy-self-heal */
+html body html { -ms-overflow-style: auto !important; }
+
+
+body {
+  scrollbar-width: auto !important;
+  -ms-overflow-style: auto !important;
+  overscroll-behavior-y: auto !important;
+}
+
+body::-webkit-scrollbar {
+  width: 12px !important;
+  display: block !important;
+}
+
+body::-webkit-scrollbar-track {
+  background: #e5e7eb !important;
+}
+
+body::-webkit-scrollbar-thumb {
+  background: #b8860b !important;
+  border-radius: 8px !important;
+  border: 2px solid #e5e7eb !important;
+}
+/* zappy-self-heal */
+body { -ms-overflow-style: auto !important; }
+
+/* zappy-self-heal */
+html body body { -ms-overflow-style: auto !important; }
+
 /* mobile-submenu-overflow-fix */
 @media (max-width: 768px) {
   .navbar .sub-menu.mobile-expanded,
