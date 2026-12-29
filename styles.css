@@ -12200,6 +12200,8 @@ html body body { -ms-overflow-style: auto !important; }
 
 .navbar .shem-menu-panel {
   display: none;
+  background: #1D3657 !important;
+  background-color: #1D3657 !important;
 }
 
 @media (max-width: 768px) {
@@ -12314,11 +12316,12 @@ html body body { -ms-overflow-style: auto !important; }
   left: 0;
   right: 0;
   top: 0;
-  background: #1D3657;
+  background: #1D3657 !important;
   z-index: 10001;
   direction: rtl;
   box-shadow: 0 12px 30px rgba(0,0,0,0.35);
   padding: 16px 20px 24px;
+  background-color: #1D3657 !important;
 }
 
 .navbar .shem-menu-close {
@@ -12372,6 +12375,8 @@ html body body { -ms-overflow-style: auto !important; }
 
 .navbar .shem-menu-panel {
   display: none !important;
+  background: #1D3657 !important;
+  background-color: #1D3657 !important;
 }
 }
 /* zappy-self-heal */
@@ -12605,6 +12610,201 @@ html body body { -ms-overflow-style: auto !important; }
   order: 1 !important;
   z-index: 2000 !important;
   margin: 0 !important;
+}
+
+.navbar .shem-menu-panel {
+  display: none;
+  position: fixed !important;
+  top: 108px !important;
+  left: 16px !important;
+  right: auto !important;
+  z-index: 99999 !important;
+  background: #1D3657 !important;
+  width: 300px !important;
+  max-width: calc(100vw - 32px) !important;
+  height: auto !important;
+  min-height: 0 !important;
+  padding: 16px 0 16px 0 !important;
+  margin: 0 !important;
+  box-shadow: 0 12px 32px rgba(0,0,0,0.4) !important;
+  border-radius: 0 0 8px 8px !important;
+  overflow: visible !important;
+  background-color: #1D3657 !important;
+}
+
+.navbar .shem-menu-panel .shem-menu-close {
+  display: block !important;
+  position: absolute !important;
+  top: 10px !important;
+  left: 10px !important;
+  right: auto !important;
+  background: transparent !important;
+  border: none !important;
+  color: #FAFAF8 !important;
+  font-size: 22px !important;
+  cursor: pointer !important;
+  z-index: 2 !important;
+}
+
+.shem-menu-panel .shem-menu-links {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 4px !important;
+  padding: 12px 8px 8px 8px !important;
+}
+
+.shem-menu-panel .shem-menu-links a {
+  display: block !important;
+  padding: 14px 20px !important;
+  color: #FAFAF8 !important;
+  font-size: 17px !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  line-height: 1.4 !important;
+  border-radius: 6px !important;
+  transition: background-color 0.2s ease !important;
+}
+
+.shem-menu-panel .shem-menu-links a:hover {
+  background-color: rgba(200,155,90,0.25) !important;
+  color: #FFFFFF !important;
+}
+
+.navbar .nav-menu > .nav-item > a {
+  color: #FAFAF8 !important;
+}
+
+.navbar .navbar-nav .nav-link {
+  color: #FAFAF8 !important;
+}
+
+.navbar .dropdown-menu .dropdown-item {
+  color: #FAFAF8 !important;
+}
+
+.navbar .nav-menu .sub-menu a {
+  color: #FAFAF8 !important;
+}
+
+.navbar .nav-menu .sub-menu li a {
+  color: #FAFAF8 !important;
+}
+
+.navbar .zappy-products-dropdown .sub-menu a {
+  color: #FAFAF8 !important;
+}
+
+.navbar .nav-search-box .nav-search-input {
+  color: #FAFAF8 !important;
+}
+
+.navbar .cart-link.nav-cart {
+  color: #FAFAF8 !important;
+}
+
+.navbar .login-link.nav-login {
+  color: #FAFAF8 !important;
+}
+
+.navbar .cart-link.nav-cart svg {
+  color: #FAFAF8 !important;
+}
+
+.navbar .login-link.nav-login svg {
+  color: #FAFAF8 !important;
+}
+
+.navbar.scrolled .cart-link.nav-cart {
+  color: #FAFAF8 !important;
+}
+
+.navbar.scrolled .login-link.nav-login {
+  color: #FAFAF8 !important;
+}
+
+.navbar.scrolled .nav-search-toggle {
+  color: #FAFAF8 !important;
+}
+
+.navbar.scrolled .search-toggle {
+  color: #FAFAF8 !important;
+}
+
+nav.navbar .pd-topbar .pd-topbar-logo .logo-text-main {
+  color: #FAFAF8 !important;
+}
+
+nav.navbar .pd-topbar .pd-topbar-logo .logo-text-sub {
+  color: #FAFAF8 !important;
+}
+
+nav.navbar .pd-topbar .pd-topbar-logo .logo-link .logo-text-wrap .logo-text-main {
+  color: #FAFAF8 !important;
+}
+
+nav.navbar .pd-topbar .pd-topbar-logo .logo-link .logo-text-wrap .logo-text-sub {
+  color: #FAFAF8 !important;
+}
+
+.navbar .shem-menu-panel.open {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  transform: translateX(0) !important;
+  background-color: #1D3657 !important;
+  background: #1D3657 !important;
+}
+
+.navbar .shem-menu-panel .shem-menu-links a {
+  color: #FFFFFF !important;
+}
+
+.navbar .nav-menu > .nav-item > a {
+  color: #FFFFFF !important;
+}
+
+.navbar .nav-menu .sub-menu a {
+  color: #FFFFFF !important;
+}
+
+.navbar .nav-menu .sub-menu li a {
+  color: #FFFFFF !important;
+}
+
+.navbar .zappy-products-dropdown .sub-menu a {
+  color: #FFFFFF !important;
+}
+
+.navbar .cart-link.nav-cart svg {
+  color: #FFFFFF !important;
+}
+
+.navbar .login-link.nav-login svg {
+  color: #FFFFFF !important;
+}
+
+.navbar.scrolled .cart-link.nav-cart {
+  color: #FFFFFF !important;
+}
+
+.navbar.scrolled .login-link.nav-login {
+  color: #FFFFFF !important;
+}
+
+nav.navbar .pd-topbar .pd-topbar-logo .logo-text-main {
+  color: #FFFFFF !important;
+}
+
+nav.navbar .pd-topbar .pd-topbar-logo .logo-text-sub {
+  color: #FFFFFF !important;
+}
+
+nav.navbar .pd-topbar .pd-topbar-logo .logo-link .logo-text-wrap .logo-text-main {
+  color: #FFFFFF !important;
+}
+
+nav.navbar .pd-topbar .pd-topbar-logo .logo-link .logo-text-wrap .logo-text-sub {
+  color: #FFFFFF !important;
 }
 /* mobile-submenu-overflow-fix */
 @media (max-width: 768px) {

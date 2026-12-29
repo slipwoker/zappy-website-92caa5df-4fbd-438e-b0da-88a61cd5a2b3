@@ -1637,6 +1637,79 @@ if (window.location.pathname === '/property-damage') {
 })();
 /* ZAPPY_CUSTOM_JS_END:a8fdce17d83e */
 
+/* ZAPPY_CUSTOM_JS_START:3414460792d3 */
+(function () {
+  function __zappyCustomInit() {
+    try {
+(function() {
+  function initShemMenu() {
+    var btn = document.querySelector('.shem-hamburger');
+    var panel = document.querySelector('.shem-menu-panel');
+    var closeBtn = document.querySelector('.shem-menu-close');
+    if (!btn || !panel) return;
+
+    if (btn._shemBound) return;
+    btn._shemBound = true;
+
+    btn.addEventListener('click', function(e) {
+      e.preventDefault();
+      e.stopPropagation();
+      var isOpen = panel.classList.contains('open');
+      if (isOpen) {
+        panel.classList.remove('open');
+        btn.classList.remove('shem-open');
+        btn.setAttribute('aria-expanded', 'false');
+      } else {
+        panel.classList.add('open');
+        btn.classList.add('shem-open');
+        btn.setAttribute('aria-expanded', 'true');
+      }
+    });
+
+    if (closeBtn) {
+      closeBtn.addEventListener('click', function(e) {
+        e.preventDefault();
+        panel.classList.remove('open');
+        btn.classList.remove('shem-open');
+        btn.setAttribute('aria-expanded', 'false');
+      });
+    }
+
+    panel.querySelectorAll('a').forEach(function(a) {
+      a.addEventListener('click', function() {
+        panel.classList.remove('open');
+        btn.classList.remove('shem-open');
+        btn.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    document.addEventListener('click', function(e) {
+      if (panel.classList.contains('open') && !panel.contains(e.target) && e.target !== btn && !btn.contains(e.target)) {
+        panel.classList.remove('open');
+        btn.classList.remove('shem-open');
+        btn.setAttribute('aria-expanded', 'false');
+      }
+    });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initShemMenu);
+  } else {
+    initShemMenu();
+  }
+})();
+    } catch (e) {
+      if (typeof console !== 'undefined' && console.warn) { console.warn('[zappy-custom-js]', e); }
+    }
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', __zappyCustomInit);
+  } else {
+    __zappyCustomInit();
+  }
+})();
+/* ZAPPY_CUSTOM_JS_END:3414460792d3 */
+
 
 /* ZAPPY_PUBLISHED_LIGHTBOX_RUNTIME */
 (function(){
