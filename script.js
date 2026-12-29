@@ -1571,6 +1571,72 @@ if (window.location.pathname === '/property-damage') {
 })();
 /* ZAPPY_CUSTOM_JS_END:9b773468a435 */
 
+/* ZAPPY_CUSTOM_JS_START:a8fdce17d83e */
+(function () {
+  function __zappyCustomInit() {
+    try {
+(function () {
+  function initHamburger() {
+    var btn = document.querySelector('.navbar .pd-topbar .shem-hamburger');
+    var panel = document.querySelector('.navbar .pd-topbar .shem-menu-panel');
+    if (!btn || !panel) return;
+    if (btn.dataset.bound === '1') return;
+    btn.dataset.bound = '1';
+
+    var closeBtn = panel.querySelector('.shem-menu-close');
+    var links = panel.querySelectorAll('a');
+
+    function open() {
+      panel.classList.add('open');
+      btn.setAttribute('aria-expanded', 'true');
+    }
+    function close() {
+      panel.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
+    }
+
+    btn.addEventListener('click', function (e) {
+      e.preventDefault();
+      e.stopPropagation();
+      if (panel.classList.contains('open')) { close(); } else { open(); }
+    });
+
+    if (closeBtn) {
+      closeBtn.addEventListener('click', function (e) {
+        e.preventDefault();
+        close();
+      });
+    }
+
+    links.forEach(function (l) {
+      l.addEventListener('click', function () { close(); });
+    });
+
+    document.addEventListener('click', function (e) {
+      if (panel.classList.contains('open') && !panel.contains(e.target) && !btn.contains(e.target)) {
+        close();
+      }
+    });
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initHamburger);
+  } else {
+    initHamburger();
+  }
+  window.addEventListener('load', initHamburger);
+})();
+    } catch (e) {
+      if (typeof console !== 'undefined' && console.warn) { console.warn('[zappy-custom-js]', e); }
+    }
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', __zappyCustomInit);
+  } else {
+    __zappyCustomInit();
+  }
+})();
+/* ZAPPY_CUSTOM_JS_END:a8fdce17d83e */
+
 
 /* ZAPPY_PUBLISHED_LIGHTBOX_RUNTIME */
 (function(){
