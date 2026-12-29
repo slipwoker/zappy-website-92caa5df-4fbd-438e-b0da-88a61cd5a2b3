@@ -1223,6 +1223,100 @@ if (window.location.pathname === '/property-damage') {
 })();
 /* ZAPPY_CUSTOM_JS_END:cc92f5d88110 */
 
+/* ZAPPY_CUSTOM_JS_START:61d42978927c */
+(function () {
+  function __zappyCustomInit() {
+    try {
+(function () {
+  // Only run on the property-damage page
+  if (!/property-damage/.test(window.location.pathname)) return;
+
+  // Create the custom scrollbar structure if it does not already exist
+  var bar = document.getElementById('dani-custom-scrollbar');
+  if (!bar) {
+    bar = document.createElement('div');
+    bar.id = 'dani-custom-scrollbar';
+    bar.style.cssText = 'position:fixed;top:0;right:0;width:16px;height:100dvh;background:rgba(255,255,255,.85);border-left:1px solid #d1d5db;z-index:2147483647;direction:ltr;touch-action:none;display:block;opacity:1;visibility:visible;';
+    var thumb = document.createElement('div');
+    thumb.id = 'dani-custom-scrollbar-thumb';
+    thumb.style.cssText = 'position:absolute;right:2px;width:12px;min-height:90px;background:#b8860b;border-radius:999px;box-shadow:0 0 0 1px #fff;top:0;left:auto;';
+    bar.appendChild(thumb);
+    document.body.appendChild(bar);
+  }
+
+  var thumb = document.getElementById('dani-custom-scrollbar-thumb');
+  var WIDTH = 16; // track visible width
+  var THUMB_W = 12;
+  var RIGHT_OFFSET = 2;
+
+  function scrollable() {
+    return Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+  }
+
+  function update() {
+    var maxScroll = scrollable();
+    var maxThumbTop = window.innerHeight - thumb.offsetHeight;
+    if (maxThumbTop < 0) maxThumbTop = 0;
+    var ratio = maxScroll > 0 ? window.scrollY / maxScroll : 0;
+    var top = ratio * maxThumbTop;
+    thumb.style.top = top + 'px';
+    thumb.style.height = Math.max(90, window.innerHeight * (window.innerHeight / document.documentElement.scrollHeight)) + 'px';
+  }
+
+  // Ensure own scrollbar (this page) keeps normal vertical scroll
+  document.documentElement.style.overflowY = 'scroll';
+
+  var dragging = false;
+
+  function thumbTopToScroll(top) {
+    var maxThumbTop = window.innerHeight - thumb.offsetHeight;
+    if (maxThumbTop < 0) maxThumbTop = 0;
+    var ratio = maxThumbTop > 0 ? top / maxThumbTop : 0;
+    return ratio * scrollable();
+  }
+
+  bar.addEventListener('pointerdown', function (e) {
+    dragging = true;
+    bar.setPointerCapture(e.pointerId);
+    // jump to the pressed position
+    var rect = bar.getBoundingClientRect();
+    var y = e.clientY - rect.top;
+    window.scrollTo(0, thumbTopToScroll(y - thumb.offsetHeight / 2));
+    update();
+    e.preventDefault();
+  });
+
+  bar.addEventListener('pointermove', function (e) {
+    if (!dragging) return;
+    var rect = bar.getBoundingClientRect();
+    var y = e.clientY - rect.top;
+    window.scrollTo(0, thumbTopToScroll(y - thumb.offsetHeight / 2));
+    update();
+  });
+
+  ['pointerup', 'pointercancel'].forEach(function (ev) {
+    bar.addEventListener(ev, function (e) {
+      dragging = false;
+    });
+  });
+
+  window.addEventListener('scroll', update);
+  window.addEventListener('resize', update);
+  window.addEventListener('load', update);
+  update();
+})();
+    } catch (e) {
+      if (typeof console !== 'undefined' && console.warn) { console.warn('[zappy-custom-js]', e); }
+    }
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', __zappyCustomInit);
+  } else {
+    __zappyCustomInit();
+  }
+})();
+/* ZAPPY_CUSTOM_JS_END:61d42978927c */
+
 
 /* ZAPPY_PUBLISHED_LIGHTBOX_RUNTIME */
 (function(){
