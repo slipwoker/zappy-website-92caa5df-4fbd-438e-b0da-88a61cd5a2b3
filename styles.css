@@ -12189,6 +12189,196 @@ html body body { -ms-overflow-style: auto !important; }
   display: block !important;
 }
 }
+
+.navbar .pd-topbar {
+  position: relative;
+}
+
+.navbar .shem-hamburger {
+  display: none;
+}
+
+.navbar .shem-menu-panel {
+  display: none;
+}
+
+@media (max-width: 768px) {
+.navbar .shem-hamburger {
+  display: flex !important;
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 44px;
+  height: 44px;
+  padding: 10px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  z-index: 10002;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.navbar .shem-hamburger .shem-hamburger-line {
+  display: block;
+  width: 26px;
+  height: 3px;
+  background: var(--background-color, var(--background, var(--bg-light, var(--background-color, var(--background, var(--bg-light, #1E3A5F))))));
+  border-radius: 2px;
+  transition: transform 0.25s ease, opacity 0.25s ease;
+}
+
+.navbar .shem-menu-panel {
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: 0;
+  background: var(--background-color, var(--background, var(--bg-light, var(--background-color, var(--background, var(--bg-light, #1E3A5F))))));
+  direction: rtl;
+  z-index: 10000;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.4);
+  padding: 16px 20px 24px;
+  box-sizing: border-box;
+}
+
+.navbar .shem-menu-close {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  margin: 0 0 8px auto;
+  background: rgba(255,255,255,0.12);
+  border: 1px solid rgba(255,255,255,0.25);
+  border-radius: 6px;
+  color: #FAFAF8;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.navbar .shem-menu-panel a {
+  display: block;
+  padding: 14px 12px;
+  color: #FAFAF8;
+  font-size: 17px;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(255,255,255,0.14);
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.navbar .shem-menu-panel a:last-child {
+  border-bottom: none;
+}
+}
+
+.navbar .pd-topbar {
+  position: relative;
+}
+
+.navbar .shem-hamburger {
+  display: none;
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 48px;
+  height: 48px;
+  background: var(--background-color, var(--background, var(--bg-light, #1E3A5F)));
+  border: 1px solid var(--accent-color, var(--accent, #C89B5A));
+  border-radius: 6px;
+  cursor: pointer;
+  z-index: 1002;
+  padding: 12px 10px;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.navbar .shem-hamburger-line {
+  display: block;
+  width: 100%;
+  height: 3px;
+  background: var(--accent-color, var(--accent, #C89B5A));
+  border-radius: 2px;
+}
+
+.navbar .shem-menu-panel {
+  display: none;
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: 0;
+  background: #1D3657;
+  z-index: 10001;
+  direction: rtl;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.35);
+  padding: 16px 20px 24px;
+}
+
+.navbar .shem-menu-close {
+  position: absolute;
+  top: 14px;
+  left: 16px;
+  width: 40px;
+  height: 40px;
+  background: rgba(200,155,90,0.15);
+  border: 1px solid rgba(200,155,90,0.5);
+  color: #F5D78A;
+  border-radius: 6px;
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.shem-menu-links {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-top: 8px;
+}
+
+.shem-menu-links a {
+  display: block;
+  padding: 13px 16px;
+  color: #FAFAF8;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(250,250,248,0.12);
+  border-radius: 4px;
+}
+
+.shem-menu-links a:hover {
+  background: rgba(200,155,90,0.18);
+  color: #F5D78A;
+}
+
+@media (max-width: 768px) {
+.navbar .shem-hamburger {
+  display: flex;
+}
+}
+
+@media (min-width: 769px) {
+.navbar .shem-hamburger {
+  display: none;
+}
+
+.navbar .shem-menu-panel {
+  display: none !important;
+}
+}
+/* zappy-self-heal */
+.navbar .shem-hamburger-line { background: var(--accent-color, var(--accent, #C89B5A)) !important; }
+.shem-menu-links a { padding: 13px 16px !important; }
+.shem-menu-links a { font-size: 16px !important; }
+
 /* mobile-submenu-overflow-fix */
 @media (max-width: 768px) {
   .navbar .sub-menu.mobile-expanded,
