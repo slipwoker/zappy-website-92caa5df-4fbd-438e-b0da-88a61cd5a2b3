@@ -12093,6 +12093,87 @@ html body body { -ms-overflow-style: auto !important; }
   display: none !important;
 }
 }
+
+@media (max-width: 768px) {
+#layout-1775162683174-dup-1776173521130 {
+  padding-top: 0 !important;
+  margin-top: 0 !important;
+}
+
+#layout-1775162683174-dup-1776173521130 .hero-about {
+  padding-top: 0 !important;
+  margin-top: 0 !important;
+}
+
+#layout-1775162683174-dup-1776173521130 .hero-about__content-wrap {
+  padding-top: 0 !important;
+  margin-top: 0 !important;
+}
+
+#layout-1775162683174-dup-1776173521130 .hero-about > div {
+  padding-top: 0 !important;
+  margin-top: 0 !important;
+}
+
+#layout-1775162683174-dup-1776173521130 h1 {
+  margin-top: 0 !important;
+}
+}
+
+@media (max-width: 768px) {
+#layout-1775162683174-dup-1776173521130 .hero-about__bg > div {
+  background-position: top center !important;
+  background-size: cover !important;
+  margin-top: 0 !important;
+}
+
+#layout-1775162683174-dup-1776173521130 .hero-about__img-frame img,
+  #layout-1775162683174-dup-1776173521130 .hero-about__img-col img {
+  object-position: top center !important;
+  margin-top: 0 !important;
+}
+}
+
+@media (max-width: 768px) {
+#layout-1775162683174-dup-1776173521130 {
+  min-height: 0 !important;
+  padding-top: 0 !important;
+  margin-top: 0 !important;
+}
+
+#layout-1775162683174-dup-1776173521130 .hero-about {
+  min-height: 0 !important;
+  padding-top: 0 !important;
+  margin-top: 0 !important;
+}
+
+#layout-1775162683174-dup-1776173521130 div[style*="position:absolute;top:0;right:0;left:0;z-index:20"] {
+  position: relative !important;
+  top: 0 !important;
+  padding: 12px 20px 16px !important;
+  margin: 0 !important;
+}
+
+#layout-1775162683174-dup-1776173521130 .hero-about__content-wrap {
+  padding-top: 24px !important;
+  margin-top: 0 !important;
+  min-height: 0 !important;
+}
+}
+
+@media (max-width: 768px) {
+#layout-1775162683174-dup-1776173521130 .hero-about__img-col .hero-about__img-frame img,
+  #layout-1775162683174-dup-1776173521130 [data-zappy-zoom-wrapper] img {
+  object-position: top center !important;
+  object-fit: cover !important;
+  top: 0 !important;
+  margin-top: 0 !important;
+}
+
+#layout-1775162683174-dup-1776173521130 .hero-about__bg > div {
+  background-position: top center !important;
+}
+}
 /* mobile-submenu-overflow-fix */
 @media (max-width: 768px) {
   .navbar .sub-menu.mobile-expanded,
