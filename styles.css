@@ -12049,6 +12049,50 @@ body { -ms-overflow-style: auto !important; }
 /* zappy-self-heal */
 html body body { -ms-overflow-style: auto !important; }
 
+
+@media (max-width: 768px) {
+#layout-1775162683174-dup-1776173521130 .hero-about {
+  min-height: auto !important;
+  display: flex !important;
+  flex-direction: column !important;
+}
+
+#layout-1775162683174-dup-1776173521130 .hero-about__content-wrap {
+  min-height: auto !important;
+  padding-top: 20px !important;
+  padding-bottom: 40px !important;
+  grid-template-columns: 1fr !important;
+}
+
+#layout-1775162683174-dup-1776173521130 div[style*="z-index:20"] {
+  position: relative !important;
+  order: 1 !important;
+  padding: 16px 20px 12px !important;
+}
+
+#layout-1775162683174-dup-1776173521130 .hero-about__bg {
+  position: relative !important;
+  height: 55vw !important;
+  min-height: 260px !important;
+  max-height: 380px !important;
+  order: 2 !important;
+}
+
+#layout-1775162683174-dup-1776173521130 .hero-about__content-wrap {
+  order: 3 !important;
+  position: relative !important;
+}
+
+#layout-1775162683174-dup-1776173521130 .hero-about__img-col {
+  display: none !important;
+}
+
+#layout-1775162683174-dup-1776173521130 .hero-about__overlay,
+  #layout-1775162683174-dup-1776173521130 .hero-about__gold-stripe,
+  #layout-1775162683174-dup-1776173521130 .hero-about__corner-deco {
+  display: none !important;
+}
+}
 /* mobile-submenu-overflow-fix */
 @media (max-width: 768px) {
   .navbar .sub-menu.mobile-expanded,
