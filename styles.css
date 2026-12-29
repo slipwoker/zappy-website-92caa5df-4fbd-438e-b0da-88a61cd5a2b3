@@ -12379,6 +12379,16 @@ html body body { -ms-overflow-style: auto !important; }
 .shem-menu-links a { padding: 13px 16px !important; }
 .shem-menu-links a { font-size: 16px !important; }
 
+
+@media (min-width: 769px) {
+.navbar .shem-hamburger {
+  display: flex !important;
+}
+}
+
+.navbar .shem-hamburger-line {
+  background-color: var(--background-color, var(--background, var(--bg-light, #1E3A5F))) !important;
+}
 /* mobile-submenu-overflow-fix */
 @media (max-width: 768px) {
   .navbar .sub-menu.mobile-expanded,
