@@ -1317,6 +1317,134 @@ if (window.location.pathname === '/property-damage') {
 })();
 /* ZAPPY_CUSTOM_JS_END:61d42978927c */
 
+/* ZAPPY_CUSTOM_JS_START:657cc469615e */
+(function () {
+  function __zappyCustomInit() {
+    try {
+(function(){
+  // Inject global stylesheet for the custom scrollbar (guaranteed on every page)
+  function ensureStyle(){
+    if (document.getElementById('dani-scrollbar-style')) return;
+    var s = document.createElement('style');
+    s.id = 'dani-scrollbar-style';
+    s.textContent =
+      '#dani-custom-scrollbar{position:fixed;top:0;right:0;width:16px;height:100dvh;background:rgba(255,255,255,.85);border-left:1px solid #d1d5db;z-index:2147483647;direction:ltr;touch-action:none;display:block !important;opacity:1 !important;visibility:visible !important;pointer-events:auto !important;}' +
+      '#dani-custom-scrollbar-thumb{position:absolute;right:2px;top:0;width:12px;min-height:90px;background:#b8860b;border-radius:999px;box-shadow:0 0 0 1px #fff;cursor:pointer;}';
+    document.head.appendChild(s);
+  }
+
+  function applyBarStyles(bar){
+    bar.style.position='fixed';bar.style.top='0';bar.style.right='0';bar.style.width='16px';
+    bar.style.height='100dvh';bar.style.background='rgba(255,255,255,.85)';bar.style.borderLeft='1px solid #d1d5db';
+    bar.style.zIndex='2147483647';bar.style.direction='ltr';bar.style.touchAction='none';
+    bar.style.display='block';bar.style.opacity='1';bar.style.visibility='visible';bar.style.pointerEvents='auto';
+  }
+  function applyThumbStyles(thumb){
+    thumb.style.position='absolute';thumb.style.right='2px';thumb.style.top='0';thumb.style.width='12px';
+    thumb.style.minHeight='90px';thumb.style.height='90px';thumb.style.background='#b8860b';
+    thumb.style.borderRadius='999px';thumb.style.boxShadow='0 0 0 1px #fff';thumb.style.cursor='pointer';
+  }
+
+  function initDaniScrollbar(){
+    ensureStyle();
+    var bar = document.getElementById('dani-custom-scrollbar');
+    if (!bar) {
+      bar = document.createElement('div');
+      bar.id = 'dani-custom-scrollbar';
+      var thumb = document.createElement('div');
+      thumb.id = 'dani-custom-scrollbar-thumb';
+      bar.appendChild(thumb);
+      document.body.appendChild(bar);
+    }
+    applyBarStyles(bar);
+
+    var thumb = document.getElementById('dani-custom-scrollbar-thumb');
+    if (!thumb) {
+      thumb = document.createElement('div');
+      thumb.id = 'dani-custom-scrollbar-thumb';
+      bar.appendChild(thumb);
+    }
+    applyThumbStyles(thumb);
+
+    function update(){
+      var doc = document.documentElement;
+      var scrollTop = window.pageYOffset || doc.scrollTop || document.body.scrollTop || 0;
+      var scrollHeight = Math.max(doc.scrollHeight, document.body.scrollHeight, 1);
+      var clientHeight = doc.clientHeight || window.innerHeight;
+      var trackHeight = bar.clientHeight || clientHeight;
+      var maxScroll = scrollHeight - clientHeight;
+      var thumbH = Math.max(90, (clientHeight / scrollHeight) * trackHeight);
+      thumb.style.height = thumbH + 'px';
+      thumb.style.minHeight = '90px';
+      var maxTop = trackHeight - thumbH;
+      var ratio = maxScroll > 0 ? scrollTop / maxScroll : 0;
+      var top = ratio * maxTop;
+      top = Math.max(0, Math.min(top, maxTop));
+      thumb.style.top = top + 'px';
+    }
+
+    function scrollToY(y){
+      var doc = document.documentElement;
+      window.scrollTo(0, y);
+      try { document.body.scrollTop = y; } catch(e){}
+      try { doc.scrollTop = y; } catch(e){}
+    }
+
+    function onPointerDown(e){
+      e.preventDefault();
+      if (bar.setPointerCapture) { try { bar.setPointerCapture(e.pointerId); } catch(err){} }
+      var rect = bar.getBoundingClientRect();
+      var doc = document.documentElement;
+      var scrollHeight = Math.max(doc.scrollHeight, document.body.scrollHeight, 1);
+      var clientHeight = doc.clientHeight || window.innerHeight;
+      var maxScroll = scrollHeight - clientHeight;
+      var trackHeight = rect.height || clientHeight;
+
+      function moveTo(clientY){
+        var thumbH = thumb.offsetHeight || 90;
+        var maxTop = trackHeight - thumbH;
+        var y = clientY - rect.top - (thumbH/2);
+        y = Math.max(0, Math.min(y, maxTop));
+        var ratio = maxTop > 0 ? y / maxTop : 0;
+        scrollToY(ratio * maxScroll);
+      }
+      moveTo(e.clientY);
+      function onMove(ev){ moveTo(ev.clientY); }
+      function onUp(){
+        bar.removeEventListener('pointermove', onMove);
+        bar.removeEventListener('pointerup', onUp);
+        bar.removeEventListener('pointercancel', onUp);
+      }
+      bar.addEventListener('pointermove', onMove);
+      bar.addEventListener('pointerup', onUp);
+      bar.addEventListener('pointercancel', onUp);
+    }
+
+    bar.addEventListener('pointerdown', onPointerDown);
+    window.addEventListener('scroll', update, {passive:true});
+    window.addEventListener('resize', update);
+    window.addEventListener('load', update);
+    update();
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initDaniScrollbar);
+  } else {
+    initDaniScrollbar();
+  }
+})();
+    } catch (e) {
+      if (typeof console !== 'undefined' && console.warn) { console.warn('[zappy-custom-js]', e); }
+    }
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', __zappyCustomInit);
+  } else {
+    __zappyCustomInit();
+  }
+})();
+/* ZAPPY_CUSTOM_JS_END:657cc469615e */
+
 
 /* ZAPPY_PUBLISHED_LIGHTBOX_RUNTIME */
 (function(){
