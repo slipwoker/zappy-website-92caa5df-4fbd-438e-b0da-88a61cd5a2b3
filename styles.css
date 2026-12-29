@@ -12174,6 +12174,21 @@ html body body { -ms-overflow-style: auto !important; }
   background-position: top center !important;
 }
 }
+
+@media (max-width: 768px) {
+#layout-1775162683174-dup-1776173521130 .hero-about__img-col {
+  display: block !important;
+  order: 0 !important;
+}
+
+#layout-1775162683174-dup-1776173521130 .hero-about {
+  display: block !important;
+}
+
+#layout-1775162683174-dup-1776173521130 .hero-about__img-frame {
+  display: block !important;
+}
+}
 /* mobile-submenu-overflow-fix */
 @media (max-width: 768px) {
   .navbar .sub-menu.mobile-expanded,
