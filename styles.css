@@ -13405,6 +13405,16 @@ nav.navbar .pd-topbar-phone {
 .navbar .shem-menu-panel a {
   color: #1F2937 !important;
 }
+
+@media (max-width: 768px) {
+.navbar .pd-topbar .shem-menu-panel {
+  transform: none !important;
+  right: 8px !important;
+  left: auto !important;
+  width: 90% !important;
+  max-width: 320px !important;
+}
+}
 /* mobile-submenu-overflow-fix */
 @media (max-width: 768px) {
   .navbar .sub-menu.mobile-expanded,
