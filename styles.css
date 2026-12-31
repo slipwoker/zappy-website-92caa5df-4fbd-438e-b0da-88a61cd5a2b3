@@ -13415,6 +13415,322 @@ nav.navbar .pd-topbar-phone {
   max-width: 320px !important;
 }
 }
+
+.google-reviews-section {
+  direction: rtl;
+  background: linear-gradient(180deg, #FBF8F2 0%, #F1ECE3 100%);
+  padding: 90px 24px 90px;
+  font-family: 'Inter', 'Source Sans 3', sans-serif;
+  color: var(--text-dark);
+}
+
+.google-reviews-section .gr-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.google-reviews-section .gr-header {
+  text-align: center;
+  margin-bottom: 44px;
+}
+
+.google-reviews-section .gr-eyebrow {
+  display: inline-block;
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #4285F4;
+  background: rgba(66,133,244,0.10);
+  border: 1px solid rgba(66,133,244,0.3);
+  padding: 5px 14px;
+  margin-bottom: 18px;
+}
+
+.google-reviews-section .gr-title {
+  font-family: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
+  font-size: 2.3rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin: 0 0 26px;
+  line-height: 1.25;
+}
+
+.google-reviews-section .gr-summary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  flex-wrap: wrap;
+}
+
+.google-reviews-section .gr-summary-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.google-reviews-section .gr-logo {
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+}
+
+.google-reviews-section .gr-rating-block {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+}
+
+.google-reviews-section .gr-big-score {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.google-reviews-section .gr-number {
+  font-size: 1.9rem;
+  font-weight: 800;
+  color: #202124;
+  line-height: 1;
+}
+
+.google-reviews-section .gr-stars, .google-reviews-section .gr-card-stars {
+  color: #FBBC05;
+  font-size: 16px;
+  display: inline-flex;
+  gap: 2px;
+}
+
+.google-reviews-section .gr-excellent {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #4285F4;
+}
+
+.google-reviews-section .gr-summary-divider {
+  width: 1px;
+  height: 44px;
+  background: #D9D2C6;
+}
+
+.google-reviews-section .gr-summary-right {
+  text-align: right;
+}
+
+.google-reviews-section .gr-trust {
+  font-size: 14px;
+  color: #3C4043;
+  margin: 0;
+  font-weight: 600;
+}
+
+.google-reviews-section .gr-count {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin: 4px 0 0;
+}
+
+.google-reviews-section .gr-carousel {
+  position: relative;
+  overflow: hidden;
+  margin: 0 -10px;
+  padding: 4px 10px;
+}
+
+.google-reviews-section .gr-track {
+  display: flex;
+  transition: transform 0.5s ease;
+}
+
+.google-reviews-section .gr-card {
+  flex: 0 0 calc(33.333% - 20px);
+  margin: 0 10px;
+  box-sizing: border-box;
+  background: #FFFFFF;
+  border: 1px solid #E8E3DA;
+  border-radius: 12px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.06);
+}
+
+.google-reviews-section .gr-card-top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.google-reviews-section .gr-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #4285F4, #34A853);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1.2rem;
+  flex-shrink: 0;
+}
+
+.google-reviews-section .gr-card-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1;
+  min-width: 0;
+}
+
+.google-reviews-section .gr-name {
+  font-size: 15px;
+  font-weight: 700;
+  color: #202124;
+}
+
+.google-reviews-section .gr-time {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.google-reviews-section .gr-card-stars {
+  font-size: 14px;
+}
+
+.google-reviews-section .gr-text {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #3C4043;
+  margin: 0;
+}
+
+.google-reviews-section .gr-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid #D9D2C6;
+  background: #FFFFFF;
+  color: var(--primary);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+  z-index: 5;
+  transition: all 0.2s ease;
+}
+
+.google-reviews-section .gr-nav:hover {
+  background: var(--primary);
+  color: #fff;
+  border-color: var(--primary);
+}
+
+.google-reviews-section .gr-nav-prev {
+  right: -10px;
+}
+
+.google-reviews-section .gr-nav-next {
+  left: -10px;
+}
+
+.google-reviews-section .gr-dots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 26px;
+}
+
+.google-reviews-section .gr-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #D0C8BC;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  transition: all 0.2s ease;
+}
+
+.google-reviews-section .gr-dot.active {
+  background: #4285F4;
+  width: 24px;
+  border-radius: 6px;
+}
+
+.google-reviews-section .gr-link-row {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.google-reviews-section .gr-read-all {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #4285F4;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.google-reviews-section .gr-read-all:hover {
+  color: #1a56d0;
+}
+
+@media (max-width: 900px) {
+.google-reviews-section .gr-card {
+  flex: 0 0 calc(50% - 20px);
+}
+}
+
+@media (max-width: 640px) {
+.google-reviews-section {
+  padding: 60px 16px 64px;
+}
+
+.google-reviews-section .gr-title {
+  font-size: 1.7rem;
+}
+
+.google-reviews-section .gr-card {
+  flex: 0 0 calc(100% - 20px);
+}
+
+.google-reviews-section .gr-summary-divider {
+  display: none;
+}
+
+.google-reviews-section .gr-summary-right {
+  text-align: center;
+}
+
+.google-reviews-section .gr-summary {
+  flex-direction: column;
+  gap: 14px;
+}
+
+.google-reviews-section .gr-nav-prev {
+  right: 0;
+}
+
+.google-reviews-section .gr-nav-next {
+  left: 0;
+}
+}
+/* zappy-self-heal */
+.google-reviews-section { padding: 90px 24px 90px !important; }
+.google-reviews-section .gr-summary { gap: 28px !important; }
+
 /* mobile-submenu-overflow-fix */
 @media (max-width: 768px) {
   .navbar .sub-menu.mobile-expanded,
