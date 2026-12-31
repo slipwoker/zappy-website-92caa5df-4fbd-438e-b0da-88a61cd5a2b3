@@ -12419,6 +12419,7 @@ html body body { -ms-overflow-style: auto !important; }
   cursor: pointer;
   z-index: 3000;
   padding: 0;
+  order: 1;
 }
 
 .navbar .pd-topbar .shem-hamburger .shem-hamburger-line {
@@ -12516,7 +12517,7 @@ html body body { -ms-overflow-style: auto !important; }
   top: auto !important;
   transform: none !important;
   flex: 0 0 auto !important;
-  order: 0 !important;
+  order: 1;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -12538,7 +12539,7 @@ html body body { -ms-overflow-style: auto !important; }
 }
 
 .navbar .pd-topbar .pd-topbar-logo {
-  order: 2 !important;
+  order: 0;
   margin-left: auto !important;
 }
 
@@ -12563,7 +12564,7 @@ html body body { -ms-overflow-style: auto !important; }
   left: 12px !important;
   top: 50% !important;
   transform: translateY(-50%) !important;
-  order: 0 !important;
+  order: 1;
   flex: none !important;
   display: flex !important;
   flex-direction: column !important;
@@ -12600,7 +12601,7 @@ html body body { -ms-overflow-style: auto !important; }
 }
 
 .navbar .pd-topbar .pd-topbar-logo {
-  order: 2 !important;
+  order: 0;
   margin-left: auto !important;
 }
 
@@ -13897,6 +13898,48 @@ nav.navbar .pd-topbar { direction: rtl !important; flex-wrap: nowrap !important;
 nav.navbar .pd-topbar .pd-topbar-logo { order: 1 !important; flex-grow: 0 !important; flex-shrink: 0 !important; margin-left: auto !important; margin-right: 0 !important; justify-content: flex-start !important; }
 nav.navbar .pd-topbar .shem-hamburger { order: 0 !important; flex-grow: 0 !important; flex-shrink: 0 !important; margin: 0 !important; }
 nav.navbar .pd-topbar .pd-topbar-phone { order: 2 !important; flex-grow: 0 !important; flex-shrink: 0 !important; margin: 0 !important; }
+
+.navbar .pd-topbar {
+  justify-content: flex-start !important;
+  align-items: center !important;
+  gap: 14px !important;
+}
+
+.navbar .pd-topbar .shem-hamburger {
+  position: static !important;
+  left: auto !important;
+  right: auto !important;
+  top: auto !important;
+  transform: none !important;
+  order: 1;
+  flex: 0 0 auto !important;
+  z-index: 3000 !important;
+}
+
+.navbar .pd-topbar .pd-topbar-logo {
+  position: static !important;
+  order: 0;
+  flex: 0 0 auto !important;
+}
+
+.navbar .pd-topbar .pd-topbar-phone {
+  position: static !important;
+  left: auto !important;
+  right: auto !important;
+  top: auto !important;
+  transform: none !important;
+  order: 2 !important;
+  margin-inline-start: auto !important;
+  flex: 0 0 auto !important;
+}
+
+nav.navbar .pd-topbar .shem-hamburger {
+  order: 1 !important;
+}
+
+nav.navbar .pd-topbar .pd-topbar-logo {
+  order: 0 !important;
+}
 /* mobile-submenu-overflow-fix */
 @media (max-width: 768px) {
   .navbar .sub-menu.mobile-expanded,
