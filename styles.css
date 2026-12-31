@@ -14171,6 +14171,42 @@ body a.zappy-call-float {
   display: none !important;
 }
 }
+
+.index-testimonials-section .gr-link-row {
+  display: flex;
+  justify-content: center;
+  margin: 28px 0 36px 0;
+}
+
+.index-testimonials-section .gr-link-row .gr-read-all {
+  display: inline-block;
+  background: linear-gradient(180deg, #D0AF58 0%, #B9973E 100%);
+  color: #FFFFFF !important;
+  font-family: 'Rubik', sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  letter-spacing: 0.02em;
+  line-height: 1;
+  text-decoration: none;
+  text-align: center;
+  padding: 18px 40px;
+  border-radius: 4px;
+  border: 1px solid #B9973E;
+  box-shadow: 0 6px 18px rgba(31, 61, 99, 0.25);
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.index-testimonials-section .gr-link-row .gr-read-all:hover {
+  background: linear-gradient(180deg, #D8BB6B 0%, #D0AF58 100%);
+  box-shadow: 0 12px 28px rgba(31, 61, 99, 0.35);
+  transform: translateY(-2px);
+  color: #FFFFFF !important;
+}
+
+.index-testimonials-section .gr-link-row .gr-read-all i {
+  margin-right: 8px;
+}
 /* mobile-submenu-overflow-fix */
 @media (max-width: 768px) {
   .navbar .sub-menu.mobile-expanded,
