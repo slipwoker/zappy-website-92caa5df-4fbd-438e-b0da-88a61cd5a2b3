@@ -1,5 +1,5 @@
 # Clean URL redirects for Render static hosting
-# Generated: 2027-01-02T18:01:09.432Z
+# Generated: 2027-01-02T18:31:03.164Z
 # NOTE: Render uses render.yaml for routing, not _redirects (that is Netlify)
 # This file is kept for reference only
 
@@ -17,6 +17,11 @@
 /menu-group-1777649747100  /menu-group-1777649747100.html  200!
 /contact  /contact.html  200!
 /property-damage  /property-damage.html  200!
+/appraisal-articles-guides/independent-property-damage-appraiser  /appraisal-articles-guides/independent-property-damage-appraiser.html  200!
+/appraisal-articles-guides/water-damage-appraiser  /appraisal-articles-guides/water-damage-appraiser.html  200!
+/appraisal-articles-guides/apartment-and-contents-damage-appraiser  /appraisal-articles-guides/apartment-and-contents-damage-appraiser.html  200!
+/appraisal-articles-guides/fire-and-burglary-damage-appraiser  /appraisal-articles-guides/fire-and-burglary-damage-appraiser.html  200!
+/appraisal-articles-guides/natural-disaster-damage-appraiser  /appraisal-articles-guides/natural-disaster-damage-appraiser.html  200!
 
 # Legal pages - redirect old .html URLs to friendly URLs
 /privacy.html  /privacy  301
