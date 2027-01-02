@@ -14207,6 +14207,14 @@ body a.zappy-call-float {
 .index-testimonials-section .gr-link-row .gr-read-all i {
   margin-right: 8px;
 }
+
+.index-services-section .index-services-card-subtitle {
+  color: var(--accent);
+  font-weight: 700;
+  font-size: 0.95rem;
+  margin: 0.2rem 0 0.5rem;
+  letter-spacing: 0.02em;
+}
 /* mobile-submenu-overflow-fix */
 @media (max-width: 768px) {
   .navbar .sub-menu.mobile-expanded,
